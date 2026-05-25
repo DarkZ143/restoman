@@ -1,0 +1,660 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RestoMan - Lux dining</title>
+    <link rel="icon" href="Logo.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  </head>
+  <body>
+    <header id="navbar">
+      <div class="logo">
+        <h1>RestoMan</h1>
+        <span>lux dining</span>
+      </div>
+
+      <button id="menu-toggle" aria-label="Toggle Navigation">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="#" class="nav-link active">HOME</a></li>
+          <li><a href="#" class="nav-link">MENU</a></li>
+          <li><a href="#" class="nav-link">PAGES</a></li>
+          <li><a href="#" class="nav-link">RESERVATION</a></li>
+          <li><a href="#" class="nav-link">BLOG</a></li>
+          <li><a href="#" class="nav-link">TEAM</a></li>
+          <li><a href="#" class="nav-link">GALLERY</a></li>
+          <li><a href="#" class="nav-link">CONTACT</a></li>
+        </ul>
+        <button class="book-btn mobile-only">BOOK A TABLE</button>
+      </nav>
+
+      <div class="header-right">
+        <div class="social-icons">
+          <a href="#">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-twitter"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+        <button class="book-btn desktop-only">BOOK A TABLE</button>
+      </div>
+    </header>
+
+    <section class="hero-section">
+      <div
+        class="slide active"
+        style="
+          background-image: url(&quot;https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&auto=format&fit=crop&q=80&quot;);
+        "
+      >
+        <div class="overlay"></div>
+      </div>
+      <div
+        class="slide"
+        style="
+          background-image: url(&quot;https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=2000&auto=format&fit=crop&quot;);
+        "
+      >
+        <div class="overlay"></div>
+      </div>
+      <div
+        class="slide"
+        style="
+          background-image: url(&quot;https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1600&auto=format&fit=crop&q=80&quot;);
+        "
+      >
+        <div class="overlay"></div>
+      </div>
+
+      <div class="hero-content">
+        <h4 class="hero-subtitle">HAPPY HOURS AT</h4>
+        <h2 class="hero-title">RestoMan</h2>
+        <p class="hero-desc">
+          We offer a highly seasonal and continuously evolving tasting menu
+          experience.
+        </p>
+        <a href="#" class="contact-link">CONTACT US</a>
+      </div>
+
+      <div class="slider-dots">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+
+    <section class="welcome-section">
+      <div class="welcome-img-container left-img">
+        <img
+          src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop"
+          alt="Fine dining ambiance"
+        />
+      </div>
+
+      <div class="welcome-content">
+        <span class="welcome-tag">— WELCOME —</span>
+        <h2 class="welcome-title">Dining at RestoMan</h2>
+        <p class="welcome-text">
+          For a truly memorable dining experience, cuisine and atmosphere are
+          paired as thoughtfully as food and wine. Ut enim ad minim veniam, quis
+          nostrud exercitation ullamco. Quia consequuntur magni dolores eos qui
+          ratione voluptatem sequi nesciunt. Animi, id est laborum et dolorum
+          fuga. Nam libero.
+        </p>
+        <button class="welcome-btn">BOOK A TABLE</button>
+      </div>
+
+      <div class="welcome-img-container right-img">
+        <img
+          src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=600&auto=format&fit=crop"
+          alt="Gourmet pastry presentation"
+        />
+      </div>
+    </section>
+
+    <section class="parallax-banner">
+      <div class="parallax-overlay"></div>
+      <div class="parallax-content">
+        <span class="parallax-tag">— COME AND SEE —</span>
+        <h2 class="parallax-title">We create delicious experiences</h2>
+      </div>
+    </section>
+
+    <section class="menu-discover-section">
+      <span class="discover-tag">— DISCOVER —</span>
+      <h2 class="discover-title">Menu of RestoMan</h2>
+    </section>
+
+    <section class="menu-showcase-section">
+      <p class="menu-intro-text">
+        Explore texture, color and of course the ultimate tastes with our menu
+        of the season. All the ingredients are fresh and carefully selected by
+        our chefs. Enjoy an extraordinary dining experience.
+      </p>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-target="starters">STARTERS</button>
+        <button class="tab-btn" data-target="main-course">MAIN COURSE</button>
+        <button class="tab-btn" data-target="soups">SOUPS</button>
+        <button class="tab-btn" data-target="desserts">DESSERTS</button>
+      </div>
+
+      <div class="menu-grid-wrapper">
+        <div class="menu-panel active" id="starters">
+          <div class="menu-column">
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Tomato Bruschetta</h3>
+                <span class="price">$4.00</span>
+              </div>
+              <p class="ingredients">Tomatoes, Olive Oil, Cheese</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Marinated Grilled Shrimp</h3>
+                <span class="price">$7.00</span>
+              </div>
+              <p class="ingredients">Fresh Shrimp, Olive Oil, Tomato Sauce</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Maitake Mushroom</h3>
+                <span class="price">$10.00</span>
+              </div>
+              <p class="ingredients">Whipped Miso, Yaki Sauce, Sesame</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Jambon Iberico</h3>
+                <span class="price">$10.00</span>
+              </div>
+              <p class="ingredients">
+                Smoked Tomato Aioli, Idiazabal Cheese, Spiced Pine Nuts
+              </p>
+            </div>
+          </div>
+          <div class="menu-column">
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Avocado & Mango Salsa</h3>
+                <span class="price">$5.00</span>
+              </div>
+              <p class="ingredients">Avocado, Mango, Tomatoes</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Baked Potato Skins</h3>
+                <span class="price">$9.00</span>
+              </div>
+              <p class="ingredients">Potatoes, Oil, Garlic</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Lobster Picante</h3>
+                <span class="price">$12.00</span>
+              </div>
+              <p class="ingredients">Grilled Corn Elote, Queso Cotija, Chili</p>
+            </div>
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Garlic Baked Cheese</h3>
+                <span class="price">$12.00</span>
+              </div>
+              <p class="ingredients">
+                Finnish Squeaky Cheese, Eggplant Conserva, Black Pepper
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="main-course">
+          <div class="menu-column">
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Grilled Ribeye Steak</h3>
+                <span class="price">$34.00</span>
+              </div>
+              <p class="ingredients">
+                Prime Beef, Garlic Butter, Rosemary Tartlet
+              </p>
+            </div>
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Pan-Seared Sea Bass</h3>
+                <span class="price">$29.00</span>
+              </div>
+              <p class="ingredients">
+                Wild Bass, Asparagus Risotto, Saffron Infused Cream
+              </p>
+            </div>
+          </div>
+          <div class="menu-column">
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Truffle Mushroom Risotto</h3>
+                <span class="price">$24.00</span>
+              </div>
+              <p class="ingredients">
+                Arborio Rice, Wild Shrooms, Shaved Black Truffle
+              </p>
+            </div>
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Roasted Duck Breast</h3>
+                <span class="price">$31.00</span>
+              </div>
+              <p class="ingredients">
+                Spiced Plum Glaze, Sweet Potato Puree, Bok Choy
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="soups">
+          <div class="menu-column">
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Wild Mushroom Velouté</h3>
+                <span class="price">$9.00</span>
+              </div>
+              <p class="ingredients">
+                Porcini Cream, White Truffle Drizzle, Herb Crostini
+              </p>
+            </div>
+          </div>
+          <div class="menu-column">
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Classic French Onion</h3>
+                <span class="price">$11.00</span>
+              </div>
+              <p class="ingredients">
+                Beef Broth, Gruyère Cheese, Toasted Baguette Crust
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-panel" id="desserts">
+          <div class="menu-column">
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Deconstructed Tiramisu</h3>
+                <span class="price">$12.00</span>
+              </div>
+              <p class="ingredients">
+                Mascarpone Mousse, Espresso Gel, Savoiardi Biscuit Crumbs
+              </p>
+            </div>
+          </div>
+          <div class="menu-column">
+            <div class="menu-item">
+              <div class="item-header">
+                <h3>Lava Chocolate Fondant</h3>
+                <span class="price">$14.00</span>
+              </div>
+              <p class="ingredients">
+                Dark Cocoa Core, Madagascar Vanilla Bean Gelato
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // =========================
+        // MENU TAB SWITCHING
+        // =========================
+
+        const tabButtons = document.querySelectorAll(".tab-btn");
+
+        const menuPanels = document.querySelectorAll(".menu-panel");
+
+        tabButtons.forEach((button) => {
+          button.addEventListener("click", () => {
+            // REMOVE ACTIVE FROM ALL BUTTONS
+            tabButtons.forEach((btn) => {
+              btn.classList.remove("active");
+            });
+
+            // REMOVE ACTIVE FROM PANELS
+            menuPanels.forEach((panel) => {
+              panel.classList.remove("active");
+            });
+
+            // ADD ACTIVE TO CLICKED BUTTON
+            button.classList.add("active");
+
+            // GET TARGET PANEL
+            const targetId = button.getAttribute("data-target");
+
+            // FIND TARGET
+            const targetPanel = document.getElementById(targetId);
+
+            // SHOW TARGET
+            targetPanel.classList.add("active");
+
+            // OPTIONAL GSAP ANIMATION
+            gsap.fromTo(
+              targetPanel.querySelectorAll(".menu-item"),
+              {
+                opacity: 0,
+                y: 30,
+              },
+              {
+                opacity: 1,
+                y: 0,
+                duration: 0.7,
+                stagger: 0.1,
+                ease: "power3.out",
+              },
+            );
+          });
+        });
+      });
+    </script>
+
+    <section class="parallax-banner booking-parallax">
+      <div class="parallax-overlay"></div>
+      <div class="parallax-content">
+        <span class="parallax-tag">— NOW BOOKING —</span>
+        <h2 class="parallax-title">Private Dinners & Happy Hours</h2>
+      </div>
+    </section>
+
+    <section class="team-section">
+      <div class="team-content">
+        <span class="team-tag">— BEHIND THE SCENES —</span>
+        <h2 class="team-title">The Team</h2>
+        <p class="team-text">
+          For a truly memorable dining experience, cuisine and atmosphere are
+          paired as thoughtfully as food and wine. Ut enim ad minim veniam, quis
+          nostrud exercitation ullamco. Quia consequuntur magni dolores eos qui
+          ratione voluptatem sequi nesciunt. Animi, id est laborum et dolorum
+          fuga. Nam libero.
+        </p>
+        <button class="team-btn">FIND MORE</button>
+      </div>
+
+      <div class="team-gallery">
+        <div class="team-img-wrapper">
+          <img
+            src="https://images.unsplash.com/photo-1577106263724-2c8e03bfe9cf?q=80&w=600&auto=format&fit=crop"
+            alt="Chef working behind the counter"
+          />
+        </div>
+        <div class="team-img-wrapper">
+          <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop"
+            alt="Barista preparing gourmet coffee"
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section">
+      <div class="testimonials-overlay"></div>
+
+      <div class="testimonials-container">
+        <span class="testimonials-tag">— TESTIMONIALS —</span>
+        <h2 class="testimonials-title">What Clients Say</h2>
+
+        <div class="testimonials-slider">
+          <div class="testimonial-slide active">
+            <blockquote class="testimonial-quote">
+              "In enim justo, rhoncus ut, imperdiet a, venenatis vitae, justo.
+              Nullam dictum felis eu pede mollis pretium. Integer tincidunt.
+              Cras dapibus. Vivamus elementum semper nisi. Aenean vulputate
+              eleifend tellus. Aenean leo ligula, porttitor eu, consequat. Duis
+              leo. Sed fringilla mauris sit amet nibh."
+            </blockquote>
+            <div class="testimonial-author">
+              <h5 class="author-name">LAURA FOSTER</h5>
+              <span class="author-sub">Agro</span>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <blockquote class="testimonial-quote">
+              "Aenean leo ligula, porttitor eu, consequat vitae, eleifend ac,
+              enim. Aliquam lorem ante, dapibus in, viverra quis, feugiat a,
+              tellus. Phasellus viverra nulla ut metus varius laoreet. Quisque
+              rutrum. Aenean imperdiet. Etiam ultricies nisi vel augue.
+              Curabitur ullamcorper ultricies nisi."
+            </blockquote>
+            <div class="testimonial-author">
+              <h5 class="author-name">MARCUS VANCE</h5>
+              <span class="author-sub">Food Critic</span>
+            </div>
+          </div>
+
+          <div class="testimonial-slide">
+            <blockquote class="testimonial-quote">
+              "Donec quam felis, ultricies nec, pellentesque eu, pretium quis,
+              sem. Nulla consequat massa quis enim. Donec pede justo, fringilla
+              vel, aliquet nec, vulputate eget, arcu. In enim justo, rhoncus ut,
+              imperdiet a, venenatis vitae, justo. Nullam dictum felis eu pede
+              mollis pretium."
+            </blockquote>
+            <div class="testimonial-author">
+              <h5 class="author-name">SOPHIA CHEN</h5>
+              <span class="author-sub">Connoisseur</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-dots">
+          <span class="t-dot active"></span>
+          <span class="t-dot"></span>
+          <span class="t-dot"></span>
+        </div>
+      </div>
+    </section>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const slides = document.querySelectorAll(".testimonial-slide");
+
+        const dots = document.querySelectorAll(".t-dot");
+
+        let currentSlide = 0;
+
+        // =========================
+        // SHOW SLIDE
+        // =========================
+
+        function showSlide(index) {
+          slides.forEach((slide) => {
+            slide.classList.remove("active");
+          });
+
+          dots.forEach((dot) => {
+            dot.classList.remove("active");
+          });
+
+          slides[index].classList.add("active");
+
+          dots[index].classList.add("active");
+
+          // GSAP ANIMATION
+          gsap.fromTo(
+            slides[index],
+            {
+              opacity: 0,
+              y: 40,
+            },
+            {
+              opacity: 1,
+              y: 0,
+              duration: 0.8,
+              ease: "power3.out",
+            },
+          );
+        }
+
+        // =========================
+        // DOT CLICK
+        // =========================
+
+        dots.forEach((dot, index) => {
+          dot.addEventListener("click", () => {
+            currentSlide = index;
+
+            showSlide(currentSlide);
+          });
+        });
+
+        // =========================
+        // AUTO SLIDE
+        // =========================
+
+        setInterval(() => {
+          currentSlide++;
+
+          if (currentSlide >= slides.length) {
+            currentSlide = 0;
+          }
+
+          showSlide(currentSlide);
+        }, 5000);
+      });
+    </script>
+
+    <section class="reservation-section">
+      <div class="reservation-container">
+        <span class="reservation-tag">— CONTACT —</span>
+        <h2 class="reservation-title">Make a Reservation</h2>
+
+        <div class="reservation-info-row">
+          <div class="info-block">
+            <h3>PRIVATE DINING</h3>
+            <p>
+              The Main Dining Room can accommodate up to 18 guests and requires
+              either a half night or full night buyout. Reservations are
+              available online 6 weeks before the date of the reservation.
+            </p>
+          </div>
+          <div class="info-block">
+            <h3>PRIVATE EVENTS</h3>
+            <p>
+              Looking for an ideal venue? Look no further. Corporate dinners,
+              special occasions, Chef's Table, let us handle your needs.
+              Reservations are available online 6 weeks before the date of the
+              reservation.
+            </p>
+          </div>
+        </div>
+
+        <form class="reservation-form" onsubmit="event.preventDefault()">
+          <div class="form-inputs-grid">
+            <input type="text" placeholder="Name" required class="form-input" />
+            <input
+              type="email"
+              placeholder="Email"
+              required
+              class="form-input"
+            />
+            <input type="tel" placeholder="Phone" required class="form-input" />
+          </div>
+          <textarea
+            placeholder="Your Message"
+            rows="6"
+            class="form-textarea"
+          ></textarea>
+
+          <button type="submit" class="reservation-submit-btn">BOOK NOW</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-col brand-col">
+          <div class="footer-logo">
+            <h2>RestoMan</h2>
+            <span>Lux dining</span>
+          </div>
+          <p class="footer-desc">
+            For a truly memorable dining experience reserve in advance a table
+            as soon as you can. Come and taste our remarkable food and wine.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">ADDRESS</h4>
+          <p>58 Ralph Ave<br />New York, New York 1111</p>
+          <p class="contact-info">
+            P: +1 800 000 111<br />
+            E: contact@restoman.com
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">HOURS</h4>
+          <p>Monday – Sunday</p>
+          <p>Lunch: 12PM – 2PM<br />Dinner: 6PM – 10PM</p>
+          <p class="happy-hour">Happy Hours: 4PM – 6PM</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">MORE INFO</h4>
+          <ul class="footer-links">
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Get in Touch</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          Copyright © 2021, RestoMan . Developed by Darkz Designed by
+          MatchThemes
+        </p>
+
+        <div class="footer-socials">
+          <a href="#">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-twitter"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+
+          <a href="#">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
